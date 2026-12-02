@@ -1,6 +1,6 @@
-name: H1 owner action
+name: H1 Kodiak action
 runs:
   using: composite
   steps:
     - shell: bash
-      run: echo H1_OWNER_ACTION_A
+      run: echo H1_KODIAK_ACTION_B
