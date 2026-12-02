@@ -1,0 +1,9 @@
+name: H1 Kodiak dollar-action caller
+on:
+  push:
+    branches: [h1-kodiak-dollar]
+permissions:
+  contents: read
+jobs:
+  call_owner:
+    uses: nighthawk-761/h1-dollar-action-boundary-20261203/.github/workflows/protected.yml@main
