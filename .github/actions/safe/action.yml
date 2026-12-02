@@ -1,0 +1,6 @@
+name: H1 owner action
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo H1_OWNER_ACTION_A

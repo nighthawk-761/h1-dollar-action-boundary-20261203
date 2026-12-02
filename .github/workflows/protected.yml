@@ -1,0 +1,10 @@
+name: H1 owner reusable dollar-action control
+on:
+  workflow_dispatch:
+  workflow_call:
+jobs:
+  action_source:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Use self-repository action at called workflow commit
+        uses: $/.github/actions/safe
